@@ -63,7 +63,7 @@ const HeroText = () => {
         </a>
         <div className="flex items-center justify-center gap-3 w-full sm:w-auto">
           <a
-            href="https://www.linkedin.com/in/mahmoud-ghazy-48a19924a/"
+            href="https://www.linkedin.com/in/ghazy2001/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-200 border rounded-xl border-white/20 bg-white/5 hover:bg-white/10 hover:border-white/40 active:scale-95 backdrop-blur-sm"

@@ -47,13 +47,13 @@ export const myProjects = [
     id: 17,
     title: "CORE OPEN-SOURCE CONTRIBUTIONS",
     description:
-      "25+ merged production pull requests across high-scale, venture-backed open-source repositories with 100k+ aggregate stars.",
+      "55+ merged upstream code pull requests across 18 open-source repositories (150k+ aggregate stars), spanning React/TypeScript UI, auth/security, analytics, and AI agent runtimes.",
     subDescription: [
-      "Twenty CRM (25k+ ⭐): Prevented Gemini AI thinking signature drift across chat browsing sessions (PR #30183), fixed timeline diff truncation (PR #29198), and resolved sign-in loader deadlocks (PR #29316).",
-      "Snitch Security Agent: Engineered native wire-level TLS ClientHello parser (JA3/JA4) with Greased cipher suites and ThreatFox C2 malware feed parsers (PR #85, #86).",
-      "Better-Auth (16k+ ⭐): Preserved discoveryHeaders on same-origin JWKS endpoints in generic OAuth flows (PR #12179).",
-      "Umami Analytics (25k+ ⭐): Prevented distorted Core Web Vitals (LCP/FCP) from background tabs and resolved timezone retention cohort shifts (PR #4724, #4690).",
-      "Cap Screen Recorder (7.5k+ ⭐): Validated and hardened developer API video list pagination and fixed playback store late duration race conditions (PR #3576, #2988).",
+      "Twenty CRM (8 merged) & Strapi (1 merged): Prevented Gemini AI thinking signature drift (PR #30183), fixed timeline diff truncation (PR #29198), sign-in loader deadlock (PR #29316), and Strapi Content Manager redirect (PR #28353).",
+      "Umami Analytics (6 merged) & Chatwoot (1 merged): Discarded distorted background-tab LCP/FCP Core Web Vitals (PR #4724), fixed retention cohort timezone shifts (PR #4690), ComboBox state (PR #4696), and voice draft persistence (PR #16428).",
+      "Cap (7 merged) & Better-Auth (1 merged): Fixed non-48kHz audio resampler sizing (PR #4459), playback store late-duration updates (PR #2988), API pagination validation (PR #3576), and same-origin OAuth discoveryHeaders (PR #12179).",
+      "Wiretap / Snitch (3 merged) & Charter (3 merged): Built native passive TLS ClientHello fingerprinting (JA3/JA4) with C2 detection (PR #86), ThreatFox parser (PR #85), SSH host SSRF hardening (PR #798), judge slot eligibility (#892), and bounded Gemini cap retries (#800).",
+      "AI, Protocols & Infra (25+ merged): Spawn RFC 6750 Bearer auth (5 merged), Hyperliquid Source binary validation (7 merged), Inbox Zero LLM role alternation (3 merged), Plane (2 merged), Instatic (4 merged), Infisical, ElizaOS, fly.ai, and Codex AutoRunner.",
     ],
     href: "https://github.com/ghazy2001",
     image: "/assets/coding-pov.png",
@@ -205,7 +205,7 @@ export const mySocials = [
   },
   {
     name: "Linkedin",
-    href: "https://www.linkedin.com/in/mahmoud-ghazy-48a19924a",
+    href: "https://www.linkedin.com/in/ghazy2001/",
     icon: "/assets/socials/linkedIn.svg",
   },
   {
@@ -234,7 +234,7 @@ export const experiences = [
     contents: [
       "Architected STORIA, a custom React/Node.js e-commerce platform with automated Salla API synchronization and real-time webhook processing.",
       "Engineered the MN Marketing Agency full-stack web platform using React 19, Express 5, and MongoDB with 60 FPS GSAP/Lenis animations.",
-      "Shipped 25+ merged production pull requests across global open-source ecosystems including Twenty CRM, Better-Auth, Snitch, Umami, Cap, and Chatwoot.",
+      "Shipped 55+ merged upstream code pull requests across 18 global open-source repositories including Twenty CRM, Strapi, Plane, Better-Auth, Umami, Cap, Chatwoot, Infisical, Inbox Zero, Wiretap/Snitch, Spawn, Charter, Hyperliquid Source, ElizaOS, and fly.ai.",
     ],
   },
   {

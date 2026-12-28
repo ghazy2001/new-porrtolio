@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mahmoud Ghazy | Senior Frontend & Full-Stack Engineer - Resume</title>
+  <title>Mahmoud Ghazy | Frontend Engineer - Resume</title>
   <style>
     :root {
       --primary: #0f172a;
       --secondary: #334155;
-      --accent: #2563eb;
+      --accent: #1e3a8a;
+      --accent-light: #2563eb;
       --text: #1e293b;
       --muted: #64748b;
-      --border: #e2e8f0;
+      --border: #cbd5e1;
       --bg: #ffffff;
     }
     * {
@@ -23,23 +24,23 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: var(--text);
       background-color: #f1f5f9;
-      line-height: 1.45;
-      font-size: 13px;
+      line-height: 1.38;
+      font-size: 11.2px;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
     .page-container {
       max-width: 850px;
-      margin: 20px auto;
+      margin: 15px auto;
       background: var(--bg);
-      padding: 36px 42px;
+      padding: 26px 34px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.06);
       border-radius: 6px;
     }
     header {
-      border-bottom: 2px solid var(--primary);
-      padding-bottom: 12px;
-      margin-bottom: 14px;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 8px;
+      margin-bottom: 9px;
     }
     .header-top {
       display: flex;
@@ -48,168 +49,185 @@
       flex-wrap: wrap;
     }
     h1 {
-      font-size: 26px;
+      font-size: 23px;
       font-weight: 800;
       color: var(--primary);
-      letter-spacing: -0.5px;
+      letter-spacing: 0;
     }
     .title-role {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--accent);
-      margin-top: 2px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-light);
+      margin-top: 1px;
+    }
+    .location-tag {
+      text-align: right;
+      font-size: 10.5px;
+      color: var(--secondary);
+      font-weight: 500;
     }
     .contact-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 8px;
-      font-size: 11.5px;
+      gap: 6px 10px;
+      margin-top: 5px;
+      font-size: 10.3px;
       color: var(--secondary);
     }
     .contact-bar a {
-      color: var(--accent);
+      color: var(--accent-light);
       text-decoration: none;
-      font-weight: 500;
+      font-weight: 600;
     }
     .contact-bar a:hover {
       text-decoration: underline;
     }
-    section {
-      margin-bottom: 14px;
+    .sep {
+      color: var(--border);
     }
-    h2 {
-      font-size: 12.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+      margin-top: 5px;
+      padding-top: 4px;
+      border-top: 1px dashed var(--border);
+      font-size: 10px;
+      color: var(--muted);
+    }
+    .meta-bar strong {
       color: var(--primary);
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 3px;
+    }
+    section {
       margin-bottom: 8px;
     }
+    h2 {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--primary);
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 2px;
+      margin-bottom: 5px;
+    }
     p.summary {
-      font-size: 12px;
+      font-size: 10.7px;
       color: var(--secondary);
-      line-height: 1.55;
+      line-height: 1.44;
       text-align: justify;
     }
     .skills-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 4px;
-      font-size: 11.5px;
+      gap: 2.5px;
+      font-size: 10.5px;
     }
     .skill-line strong {
       color: var(--primary);
-      min-width: 140px;
+      min-width: 148px;
       display: inline-block;
     }
     .exp-item {
-      margin-bottom: 11px;
+      margin-bottom: 6px;
     }
     .exp-header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      font-size: 12.5px;
+      font-size: 11.2px;
     }
     .exp-company {
       font-weight: 700;
       color: var(--primary);
     }
     .exp-role {
-      font-weight: 600;
-      color: var(--accent);
-      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-light);
+      font-size: 11px;
     }
     .exp-date {
-      font-size: 11px;
+      font-size: 10px;
       color: var(--muted);
-      font-weight: 500;
+      font-weight: 600;
     }
     .exp-sub {
-      font-size: 11px;
+      font-size: 10px;
       font-style: italic;
       color: var(--muted);
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
     ul.bullet-list {
-      list-style-type: square;
-      padding-left: 16px;
-      font-size: 11.5px;
+      list-style-type: disc;
+      padding-left: 15px;
+      font-size: 10.5px;
       color: var(--secondary);
     }
     ul.bullet-list li {
-      margin-bottom: 3.5px;
-      line-height: 1.45;
+      margin-bottom: 1.8px;
+      line-height: 1.36;
     }
     ul.bullet-list li strong {
       color: var(--primary);
     }
+    .oss-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 14px;
+      font-size: 10.2px;
+    }
     .oss-item {
-      margin-bottom: 7px;
-      font-size: 11.5px;
-    }
-    .oss-repo {
-      font-weight: 700;
-      color: var(--primary);
-      font-size: 12px;
-    }
-    .oss-desc {
       color: var(--secondary);
-      line-height: 1.45;
+      line-height: 1.36;
     }
-    .oss-desc a {
-      color: var(--accent);
+    .oss-item strong {
+      color: var(--primary);
+    }
+    .oss-item a {
+      color: var(--accent-light);
       text-decoration: none;
       font-weight: 600;
     }
-    .oss-desc a:hover {
-      text-decoration: underline;
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 10.5px;
+    }
+    .edu-row strong {
+      color: var(--primary);
     }
     .print-btn-bar {
       display: flex;
       justify-content: center;
       align-items: center;
       gap: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       flex-wrap: wrap;
     }
     .print-btn {
-      background: var(--accent);
+      background: var(--accent-light);
       color: #fff;
       border: 1px solid transparent;
-      padding: 9px 18px;
-      border-radius: 6px;
+      padding: 8px 16px;
+      border-radius: 5px;
       cursor: pointer;
       font-weight: 600;
-      font-size: 13px;
+      font-size: 12px;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      transition: all 0.2s;
-    }
-    .print-btn:hover {
-      opacity: 0.9;
-      transform: translateY(-1px);
-    }
-    .print-btn.secondary {
-      background: #374151;
-    }
-    .print-btn.download {
-      background: #059669;
+      gap: 5px;
     }
     @page {
       size: A4;
-      margin: 8mm 10mm;
+      margin: 7mm 9mm;
     }
     @media print {
       body {
         background: #fff;
-        font-size: 11px;
-        line-height: 1.35;
+        font-size: 10.3px;
+        line-height: 1.32;
       }
       .page-container {
         box-shadow: none;
@@ -220,64 +238,61 @@
       .print-btn-bar {
         display: none;
       }
-      .page-break {
-        page-break-before: always;
-        break-before: page;
-      }
-      a {
-        text-decoration: none;
-      }
       section {
-        margin-bottom: 8px;
+        margin-bottom: 6px;
       }
       h2 {
-        margin-bottom: 5px;
-        padding-bottom: 2px;
+        margin-bottom: 3.5px;
+        padding-bottom: 1.5px;
       }
       .exp-item {
-        margin-bottom: 7px;
-      }
-      .oss-item {
         margin-bottom: 5px;
       }
       ul.bullet-list li {
-        margin-bottom: 2px;
-        line-height: 1.35;
+        margin-bottom: 1.5px;
+        line-height: 1.32;
       }
     }
   </style>
 </head>
 <body>
   <div class="print-btn-bar">
-    <a href="/" class="print-btn secondary">← Back to Portfolio</a>
-    <button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
-    <a href="/Mahmoud_Ghazy_Resume.pdf" download="Mahmoud_Ghazy_Resume.pdf" class="print-btn download">⬇️ Download PDF (2-Page ATS)</a>
+    <button class="print-btn" onclick="window.print()">Print / Save as PDF (Frontend Engineer CV)</button>
   </div>
 
   <div class="page-container">
     <header>
       <div class="header-top">
         <div>
-          <h1>MAHMOUD GHAZY</h1>
-          <div class="title-role">Senior Frontend / Full-Stack Engineer</div>
+          <h1>Mahmoud Ghazy</h1>
+          <div class="title-role">Frontend Engineer (React · Next.js · TypeScript)</div>
         </div>
-        <div style="text-align: right; font-size: 11.5px; color: var(--muted);">
-          Egypt · Available for Remote Worldwide (UTC+2)
+        <div class="location-tag">
+          El Mahalla El Kubra, Gharbia, Egypt (UTC+2)
         </div>
       </div>
       <div class="contact-bar">
-        <span>📞 <a href="tel:+201003485691">+201003485691</a></span>
-        <span>✉️ <a href="mailto:mahmoudghazy2001@gmail.com">mahmoudghazy2001@gmail.com</a></span>
-        <span>🌐 <a href="https://mahmoudghazy-portfolio.vercel.app/" target="_blank">mahmoudghazy-portfolio.vercel.app</a></span>
-        <span>🐙 <a href="https://github.com/ghazy2001" target="_blank">github.com/ghazy2001</a></span>
-        <span>💼 <a href="https://www.linkedin.com/in/mahmoud-ghazy-48a19924a/" target="_blank">linkedin.com/in/mahmoud-ghazy</a></span>
+        <span><a href="tel:+201003485691">+201003485691</a></span>
+        <span class="sep">|</span>
+        <span><a href="mailto:mahmoudghazy2001@gmail.com">mahmoudghazy2001@gmail.com</a></span>
+        <span class="sep">|</span>
+        <span><a href="https://github.com/ghazy2001" target="_blank">github.com/ghazy2001</a></span>
+        <span class="sep">|</span>
+        <span><a href="https://www.linkedin.com/in/ghazy2001/" target="_blank">linkedin.com/in/ghazy2001</a></span>
+        <span class="sep">|</span>
+        <span><a href="https://mahmoudghazy-portfolio.vercel.app/" target="_blank">mahmoudghazy-portfolio.vercel.app</a></span>
+      </div>
+      <div class="meta-bar">
+        <span>Languages: <strong>English (Fluent / Professional)</strong>, <strong>Arabic (Native)</strong></span>
+        <span>Military Status: <strong>Fully Exempted</strong></span>
+        <span>Availability: <strong>Immediately Available (Remote &amp; Relocation)</strong></span>
       </div>
     </header>
 
     <section>
       <h2>Professional Summary</h2>
       <p class="summary">
-        Product-minded Senior Frontend &amp; Full-Stack Engineer with a proven track record engineering high-performance enterprise ERP web clients, scalable B2B SaaS platforms, and concurrency-safe developer tooling. Bridges <strong>4 years of operational cash flow and accounting domain expertise</strong> (Bachelor of Commerce in Accounting &amp; Finance) with modern software engineering across <strong>React 19, TypeScript, Next.js, Node.js, and PostgreSQL</strong>. Active core contributor with <strong>25+ merged production pull requests</strong> across global open-source ecosystems including <strong>Twenty CRM, Better-Auth, Snitch, Umami, Cap, and Chatwoot</strong>. Recognized for shipping sub-1.2s LCP web clients, building complex JSON-RPC view parsers, and automating business workflows.
+        Results-driven Frontend Engineer specialized in architecting fast, accessible, and scalable web applications using <strong>React (18/19), Next.js (App Router), TypeScript</strong>, and modern UI design systems. Proven track record building enterprise <strong>Odoo ERP</strong> web clients and commercial <strong>Salla</strong> e-commerce storefronts—achieving <strong>sub-1.2s LCP</strong>, <strong>60 FPS</strong> interactive data grids across 10,000+ records, <strong>100% WCAG 2.1 AA</strong> accessibility, and seamless bilingual <strong>Arabic/English (RTL/LTR)</strong> interfaces. Active open-source contributor with <strong>55+ merged upstream code PRs across 18 repositories</strong> (Twenty CRM, Strapi, Plane, Better-Auth, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Wiretap/Snitch, Spawn, Charter, Hyperliquid Source, fly.ai), backed by 4 years of financial and ERP domain expertise.
       </p>
     </section>
 
@@ -285,22 +300,16 @@
       <h2>Technical Skills</h2>
       <div class="skills-grid">
         <div class="skill-line">
-          <strong>Languages &amp; Core:</strong> TypeScript, JavaScript (ES6+), Go, Python, SQL (PostgreSQL), HTML5, CSS3, JSON
+          <strong>Frontend Core:</strong> React 19, Next.js (App Router, SSR, SSG), TypeScript, JavaScript (ES6+), HTML5, CSS3, Vite
         </div>
         <div class="skill-line">
-          <strong>Frontend &amp; Systems:</strong> React 19, Next.js (App Router, SSR, SSG), Vite, React Three Fiber, Three.js, Core Web Vitals
+          <strong>State, Data &amp; Forms:</strong> TanStack Query (React Query), Zustand, Redux Toolkit, React Hook Form, Zod, REST APIs, GraphQL, JSON-RPC
         </div>
         <div class="skill-line">
-          <strong>State &amp; UI Architecture:</strong> TanStack Query (React Query), Zustand, Redux Toolkit, Tailwind CSS, shadcn/ui, Framer Motion, GSAP, Recharts
+          <strong>UI Systems, 3D &amp; Motion:</strong> Tailwind CSS, shadcn/ui, Radix UI, Material UI (MUI), Framer Motion, GSAP, Three.js / React Three Fiber, Recharts, RTL/LTR
         </div>
         <div class="skill-line">
-          <strong>Backend &amp; Integrations:</strong> Node.js, Express.js, NestJS, RESTful APIs, JSON-RPC, GraphQL, Webhooks, Odoo ERP, Salla Platform
-        </div>
-        <div class="skill-line">
-          <strong>Databases &amp; Auth:</strong> PostgreSQL, MongoDB, Redis, Prisma ORM, OAuth 2.0 / OIDC, Better-Auth, JWT, Bcrypt, JA3/JA4 TLS Fingerprinting
-        </div>
-        <div class="skill-line">
-          <strong>Testing &amp; Tooling:</strong> Git, GitHub Actions, Vitest, Jest, Docker, Nginx Reverse Proxies, Vercel
+          <strong>Quality, Testing &amp; APIs:</strong> Core Web Vitals (LCP, CLS, INP), WCAG 2.1 AA, Vitest, Jest, Node.js, Express, Better-Auth, Git/GitHub Actions, Vercel
         </div>
       </div>
     </section>
@@ -309,99 +318,73 @@
       <h2>Professional Experience</h2>
       <div class="exp-item">
         <div class="exp-header">
-          <div><span class="exp-company">Crevisoft</span> — <span class="exp-role">Senior Frontend Engineer (Enterprise ERP Systems)</span></div>
+          <div><span class="exp-company">Crevisoft</span> — <span class="exp-role">Frontend Engineer</span></div>
           <div class="exp-date">March 2026 – Present | Remote, Egypt</div>
         </div>
         <div class="exp-sub">Project: TAMAYOZ – Enterprise ERP Web Platform (Odoo Integration)</div>
         <ul class="bullet-list">
-          <li><strong>Architected a modular enterprise SPA web client</strong> for the Odoo ERP ecosystem using React 19, TypeScript, Vite, Tailwind CSS, and Zustand, slashing initial page load times by 45% (sub-1.2s LCP) and achieving 100% WCAG 2.1 AA accessibility compliance across bilingual (Arabic/English) interfaces.</li>
-          <li><strong>Engineered a dynamic multi-view rendering engine</strong> parsing backend XML view architectures to render dynamic editable data grids, Kanban boards, Gantt charts, and Recharts analytics at 60 FPS across 10,000+ records.</li>
-          <li><strong>Decreased user task completion time by 30%</strong> by engineering interactive enterprise workflows, real-time Chatter audit logs, multi-step modal wizards, and a centralized dialog orchestrator.</li>
-          <li><strong>Eliminated 99% of CORS authentication errors</strong> and cross-domain credential drops across 1,000+ daily sessions by integrating cookie-based JSON-RPC and REST APIs configured with Vercel and Nginx reverse proxies.</li>
-          <li><strong>Reduced component re-renders by 65%</strong> across complex nested views with scalable Zustand state slices and fluid RTL/LTR responsive layouts.</li>
+          <li><strong>Architected a modular React 19, TypeScript, Vite, and Tailwind CSS SPA client</strong> for the Odoo ERP ecosystem, slashing initial page load times by 45% (sub-1.2s LCP) and achieving 100% WCAG 2.1 AA accessibility across Arabic/English RTL/LTR interfaces.</li>
+          <li><strong>Engineered a dynamic multi-view UI rendering engine</strong> parsing backend XML view schemas into editable virtualized data tables, Kanban boards, Gantt charts, and Recharts analytics dashboards at 60 FPS across 10,000+ records.</li>
+          <li><strong>Reduced unnecessary component re-renders by 65%</strong> across deeply nested views using granular Zustand state slices, while decreasing user workflow completion time by 30% via multi-step modal wizards and real-time Chatter logs.</li>
+          <li><strong>Eliminated 99% of CORS and cross-domain session drops</strong> across 1,000+ daily sessions by integrating cookie-based JSON-RPC and REST APIs over Nginx and Vercel reverse proxies.</li>
         </ul>
       </div>
 
       <div class="exp-item">
         <div class="exp-header">
-          <div><span class="exp-company">Self-Employed / Open-Source</span> — <span class="exp-role">Full-Stack &amp; Frontend Engineer</span></div>
+          <div><span class="exp-company">Independent &amp; Open-Source</span> — <span class="exp-role">Frontend &amp; Web Engineer</span></div>
           <div class="exp-date">January 2025 – Present | Remote</div>
         </div>
         <ul class="bullet-list">
-          <li><strong>STORIA (Full-Stack E-Commerce Engine — Salla Integration, 2026):</strong> Architected a custom React/Node.js/MongoDB e-commerce platform with automated Salla API sync and real-time webhooks; increased checkout completion by 25%, reduced sync latency by 70%, and saved 15+ hours/week of manual operations.</li>
-          <li><strong>MN Marketing Agency (Full-Stack Platform, 2025):</strong> Built a high-performance React 19, Express 5, and MongoDB marketing platform with JWT/Bcrypt authentication, 60 FPS GSAP/Lenis animations, and &lt;0.02 CLS across 10,000+ monthly visits.</li>
-          <li><strong>TreeShift (Git Worktree Engine CLI):</strong> Built a blazing-fast Git worktree developer tool in TypeScript with an interactive TUI, eliminating branch-switching overhead; open-sourced with active developer adoption.</li>
+          <li><strong>STORIA E-Commerce Storefront (Salla Integration):</strong> Developed a mobile-first React storefront integrated with Salla REST APIs and real-time webhooks; improved mobile page speed by 40%, lowered bounce rate by 22%, and increased checkout completion by 25%.</li>
+          <li><strong>MN Marketing Agency &amp; Interactive 3D Web:</strong> Built high-craft React 19 interfaces featuring 60 FPS GSAP/Lenis scroll animations, Framer Motion layout transitions (&lt;0.02 CLS), and React Three Fiber 3D product showcases (45% smaller 3D asset payload).</li>
+          <li><strong>TreeShift (Developer UI / CLI):</strong> Created a fast TypeScript interactive terminal UI tool for managing Git worktrees with active developer adoption.</li>
         </ul>
       </div>
 
       <div class="exp-item">
         <div class="exp-header">
-          <div><span class="exp-company">Modern Wood Manufacturing &amp; Trading</span> — <span class="exp-role">Operations &amp; Financial Accounting Manager</span></div>
+          <div><span class="exp-company">Modern Wood Manufacturing &amp; Trading</span> — <span class="exp-role">Operations &amp; Financial Systems Manager</span></div>
           <div class="exp-date">March 2020 – July 2024 | Egypt</div>
         </div>
         <ul class="bullet-list">
-          <li><strong>Directed overall operations and financial accounting</strong> for a commercial manufacturing facility for 4+ years, managing 600K+ EGP in monthly cash flow and raw material procurement.</li>
-          <li><strong>Supervised warehouse inventory, billing reconciliation, and production scheduling</strong>, managing double-entry bookkeeping and order dispatch for hundreds of commercial B2B clients.</li>
-          <li><strong>Bridged financial domain expertise into software architecture</strong>, bringing direct mastery of double-entry ledgers, billing reconciliation, tax/currency edge cases, and RBAC permissions into ERP and SaaS platforms.</li>
+          <li><strong>Directed operational cash flow (600K+ EGP/month)</strong>, inventory ledgers, and B2B billing for 100+ commercial clients—providing strong business domain intuition for complex ERP, FinTech, and e-commerce frontend workflows.</li>
         </ul>
       </div>
     </section>
 
-    <div class="page-break"></div>
-
     <section>
-      <h2>Featured Open-Source Contributions (25+ Merged Upstream PRs)</h2>
-      
-      <div class="oss-item">
-        <div class="oss-repo">💼 Twenty CRM (Enterprise Open-Source CRM, 25k+ ⭐)</div>
-        <div class="oss-desc">
-          • <strong>AI Chat Reasoning Signature Drift Prevention:</strong> Omitted historical reasoning parts to prevent Gemini thinking signature drift in multi-turn AI interactions (<a href="https://github.com/twentyhq/twenty/pull/30183" target="_blank">PR #30183</a>).<br>
-          • <strong>Timeline Activity Field Diff Tooltip:</strong> Prevented timeline diff value hard-truncation on long field changes and enabled full-text tooltip previews (<a href="https://github.com/twentyhq/twenty/pull/29198" target="_blank">PR #29198</a> — merged by founder Charles Bochet).<br>
-          • <strong>Sign-in Infinite Loader Fix:</strong> Prevented indefinite spinner freeze during sign-in when public workspace metadata is present by deriving active query loading state (<a href="https://github.com/twentyhq/twenty/pull/29316" target="_blank">PR #29316</a>).<br>
-          • <strong>Slack Message Unfurl Inputs &amp; Mail Sanitization:</strong> Exposed schema unfurl properties and sanitized IMAP/SMTP inputs (<a href="https://github.com/twentyhq/twenty/pull/29168" target="_blank">PR #29168</a>, <a href="https://github.com/twentyhq/twenty/pull/29163" target="_blank">PR #29163</a>).
+      <h2>Selected Open-Source Contributions (55+ Merged Upstream PRs · 18 Repositories)</h2>
+      <div class="oss-grid">
+        <div class="oss-item">
+          • <strong>Twenty CRM (8 merged):</strong> Fixed timeline field-diff truncation with tooltips (<a href="https://github.com/twentyhq/twenty/pull/29198" target="_blank">#29198</a>), sign-in infinite spinner (<a href="https://github.com/twentyhq/twenty/pull/29316" target="_blank">#29316</a>), &amp; AI chat reasoning signature drift (<a href="https://github.com/twentyhq/twenty/pull/30183" target="_blank">#30183</a>).
         </div>
-      </div>
-
-      <div class="oss-item">
-        <div class="oss-repo">🛡️ Snitch (Process Firewall &amp; Security Inspection Agent)</div>
-        <div class="oss-desc">
-          • <strong>Native Passive TLS ClientHello Fingerprinting (JA3 / JA4) &amp; C2 Detection:</strong> Engineered zero-dependency wire-level ClientHello parser, RFC 8701 GREASE filtering, canonical JA3/JA4 hashing, offline C2 fingerprint database (Cobalt Strike, Sliver, Mythic), and real-time C2 alerting (<a href="https://github.com/aixisstudio/Snitch/pull/86" target="_blank">PR #86</a> — maintainer commendation: <em>"merged — this is exactly what a security DB should look like... ships real, passive C2 detection"</em>).<br>
-          • <strong>ThreatFox C2 Threat-Feed Parser:</strong> Engineered native parser for abuse.ch ThreatFox C2 indicators (CSV/JSON), IP sanitization, and scheduled threat-feed presets (<a href="https://github.com/aixisstudio/Snitch/pull/85" target="_blank">PR #85</a>).
+        <div class="oss-item">
+          • <strong>Umami Analytics (6 merged):</strong> Discarded background-tab LCP/FCP Core Web Vitals (<a href="https://github.com/umami-software/umami/pull/4724" target="_blank">#4724</a>), retention cohort timezone shift (<a href="https://github.com/umami-software/umami/pull/4690" target="_blank">#4690</a>), &amp; ComboBox state (<a href="https://github.com/umami-software/umami/pull/4696" target="_blank">#4696</a>).
         </div>
-      </div>
-
-      <div class="oss-item">
-        <div class="oss-repo">🔑 Better-Auth (Modern TypeScript Authentication Engine, 16k+ ⭐)</div>
-        <div class="oss-desc">
-          • <strong>Discovery Headers Same-Origin Preservation:</strong> Preserved <code>discoveryHeaders</code> during discovery revalidation and sent them exclusively to same-origin JWKS endpoints in generic OAuth flows (<a href="https://github.com/better-auth/better-auth/pull/12179" target="_blank">PR #12179</a>).
+        <div class="oss-item">
+          • <strong>Cap &amp; Chatwoot (8 merged):</strong> Playback store late-duration updates &amp; non-48kHz audio resampler in Cap (<a href="https://github.com/CapSoftware/Cap/pull/2988" target="_blank">#2988</a>, <a href="https://github.com/CapSoftware/Cap/pull/4459" target="_blank">#4459</a>); voice announcement draft persistence in Chatwoot (<a href="https://github.com/chatwoot/chatwoot/pull/16428" target="_blank">#16428</a>).
         </div>
-      </div>
-
-      <div class="oss-item">
-        <div class="oss-repo">📊 Umami Analytics (Privacy-Focused Web Analytics, 25k+ ⭐)</div>
-        <div class="oss-desc">
-          • <strong>Background Tab Core Web Vitals Discard:</strong> Discarded distorted LCP/FCP metrics from background tab loads per Chrome Web Vitals standards (<a href="https://github.com/umami-software/umami/pull/4724" target="_blank">PR #4724</a>).<br>
-          • <strong>Retention Cohort Timezone Shift:</strong> Resolved timezone shifts in retention cohort dates using <code>parseBackendDate</code> (<a href="https://github.com/umami-software/umami/pull/4690" target="_blank">PR #4690</a>).
+        <div class="oss-item">
+          • <strong>Strapi, Plane &amp; Better-Auth:</strong> Content Manager redirect (<a href="https://github.com/strapi/strapi/pull/28353" target="_blank">Strapi #28353</a>), relation visibility contracts (<a href="https://github.com/makeplane/plane/pull/10513" target="_blank">Plane #10513</a>), &amp; same-origin OAuth headers (<a href="https://github.com/better-auth/better-auth/pull/12179" target="_blank">Better-Auth #12179</a>).
         </div>
-      </div>
-
-      <div class="oss-item">
-        <div class="oss-repo">🎥 Cap (High-Performance Screen Recorder, 7.5k+ ⭐)</div>
-        <div class="oss-desc">
-          • <strong>Developer API Pagination Hardening:</strong> Hardened API query validation against fractional/oversized parameters and negative offsets (<a href="https://github.com/CapSoftware/Cap/pull/3576" target="_blank">PR #3576</a>).<br>
-          • <strong>Playback Store Late Updates &amp; Auth Guard:</strong> Notified subscribers when late <code>fallbackDuration</code> updates the playback store (<a href="https://github.com/CapSoftware/Cap/pull/2988" target="_blank">PR #2988</a>) and integrated reactions auth guard (<a href="https://github.com/CapSoftware/Cap/pull/2977" target="_blank">PR #2977</a>).
+        <div class="oss-item">
+          • <strong>Inbox Zero, Infisical &amp; ElizaOS:</strong> LLM role alternation (<a href="https://github.com/elie222/inbox-zero/pull/4649" target="_blank">Inbox Zero #4649</a>), Cloudflare sync drawer (<a href="https://github.com/Infisical/infisical/pull/8885" target="_blank">Infisical #8885</a>), &amp; GitHub action unwrapping (<a href="https://github.com/elizaOS/eliza/pull/39783" target="_blank">Eliza #39783</a>).
+        </div>
+        <div class="oss-item">
+          • <strong>Security, Systems &amp; AI Protocols (21 merged):</strong> Passive TLS JA3/JA4 C2 detection (<a href="https://github.com/aixisstudio/Wiretap/pull/86" target="_blank">Wiretap #86</a>), RFC 6750 Bearer auth (<a href="https://github.com/Spawn-Backrooms/spawn/pull/7541" target="_blank">Spawn #7541</a>), SSH/offer hardening (<a href="https://github.com/drew-dot-com/charter/pull/892" target="_blank">Charter #892</a>, <a href="https://github.com/drew-dot-com/charter/pull/800" target="_blank">#800</a>, <a href="https://github.com/drew-dot-com/charter/pull/798" target="_blank">#798</a>), &amp; fly.ai (<a href="https://github.com/alextitonis/fly.ai/pull/1256" target="_blank">#1256</a>).
         </div>
       </div>
     </section>
 
     <section>
       <h2>Education</h2>
-      <div class="exp-header">
+      <div class="edu-row">
         <div><strong>Bachelor of Commerce (B.Com) in Accounting &amp; Finance</strong> — Tanta University, Egypt</div>
-        <div class="exp-date">Graduated 2023</div>
+        <div style="color: var(--muted); font-weight: 600;">Graduated 2023 · Cumulative Grade: Very Good</div>
       </div>
-      <p style="font-size: 11px; color: var(--muted); margin-top: 2px;">
-        Curriculum focused on financial accounting, auditing, corporate taxation, and operations research—forming the domain foundation for architecting complex ERP, billing engines, and FinTech systems.
+      <p style="font-size: 10px; color: var(--muted); margin-top: 1.5px;">
+        Graduation Thesis in Internal Audit &amp; Financial Reporting (Grade: Excellent / Honors).
       </p>
     </section>
   </div>
