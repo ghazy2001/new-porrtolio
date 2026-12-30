@@ -47,12 +47,12 @@ export const myProjects = [
     id: 17,
     title: "CORE OPEN-SOURCE CONTRIBUTIONS",
     description:
-      "56+ merged upstream code contributions across 19 open-source repositories (150k+ aggregate stars), spanning React/TypeScript UI, auth/security, analytics, and AI agent runtimes.",
+      "57+ merged upstream code contributions across 20 open-source repositories (180k+ aggregate stars), spanning React/TypeScript UI, commerce workflows, auth/security, analytics, and AI agent runtimes.",
     subDescription: [
       "Twenty CRM (8 merged) & Strapi (1 merged): Prevented Gemini AI thinking signature drift (PR #30183), fixed timeline diff truncation (PR #29198), sign-in loader deadlock (PR #29316), and Strapi Content Manager redirect (PR #28353).",
       "Umami Analytics (6 merged) & Chatwoot (1 merged): Discarded distorted background-tab LCP/FCP Core Web Vitals (PR #4724), fixed retention cohort timezone shifts (PR #4690), ComboBox state (PR #4696), and voice draft persistence (PR #16428).",
       "Cap (7 merged) & Better-Auth (1 merged): Fixed non-48kHz audio resampler sizing (PR #4459), playback store late-duration updates (PR #2988), API pagination validation (PR #3576), and same-origin OAuth discoveryHeaders (PR #12179).",
-      "AgentBus (0.7.8 via #925), Wiretap / Snitch (3 merged) & Charter (3 merged): Implemented API key secret rotation without ending the key or its tree in AgentBus (PR #903 / #925), native passive TLS ClientHello fingerprinting (JA3/JA4) with C2 detection (Wiretap #86), ThreatFox parser (#85), SSH host SSRF hardening (Charter #798), judge slot eligibility (#892), and bounded Gemini cap retries (#800).",
+      "Medusa #18528, AgentBus (0.7.8 via #925), Wiretap / Snitch (3 merged) & Charter (3 merged): Fixed core-flows compensation rollbacks & BigNumber precision in Medusa, implemented API key secret rotation without ending the key tree in AgentBus (PR #903 / #925), native passive TLS ClientHello fingerprinting (JA3/JA4) with C2 detection (Wiretap #86), ThreatFox parser (#85), SSH host SSRF hardening (Charter #798), judge slot eligibility (#892), and bounded Gemini cap retries (#800).",
       "AI, Protocols & Infra (25+ merged): Spawn RFC 6750 Bearer auth (5 merged), Hyperliquid Source binary validation (7 merged), Inbox Zero LLM role alternation (3 merged), Plane (2 merged), Instatic (4 merged), Infisical, ElizaOS, fly.ai, and Codex AutoRunner.",
     ],
     href: "https://github.com/ghazy2001",
@@ -234,7 +234,7 @@ export const experiences = [
     contents: [
       "Architected STORIA, a custom React/Node.js e-commerce platform with automated Salla API synchronization and real-time webhook processing.",
       "Engineered the MN Marketing Agency full-stack web platform using React 19, Express 5, and MongoDB with 60 FPS GSAP/Lenis animations.",
-      "Shipped 56+ merged upstream code contributions across 19 global open-source repositories including Twenty CRM, Strapi, Plane, Better-Auth, Umami, Cap, Chatwoot, Infisical, Inbox Zero, AgentBus, Wiretap/Snitch, Spawn, Charter, Hyperliquid Source, ElizaOS, and fly.ai.",
+      "Shipped 57+ merged upstream code contributions across 20 global open-source repositories including Medusa, Twenty CRM, Strapi, Plane, Better-Auth, Umami, Cap, Chatwoot, Infisical, Inbox Zero, AgentBus, Wiretap/Snitch, Spawn, Charter, Hyperliquid Source, ElizaOS, and fly.ai.",
     ],
   },
   {
